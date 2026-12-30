@@ -9,7 +9,6 @@ import json
 import logging
 import logging.handlers
 
-
 Base = declarative_base()
 
 

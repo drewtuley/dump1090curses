@@ -2,7 +2,6 @@ from datetime import datetime
 import sys
 import re
 
-
 FORMAT = "%Y-%m-%d %H:%M:%S,%f"
 epoch = datetime(1970, 1, 1)
 
