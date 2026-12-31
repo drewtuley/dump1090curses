@@ -6,7 +6,6 @@ import logging.handlers
 import requests
 from persistqueue import PDict
 
-
 with open("config.toml", "rb") as f:
     config = tomllib.load(f)
 

@@ -3,7 +3,6 @@ import tomllib
 import sqlite3
 from datetime import datetime
 
-
 valid_keys = ["reg", "icao", "type"]
 if __name__ == "__main__":
 

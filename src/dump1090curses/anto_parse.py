@@ -4,7 +4,6 @@ from datetime import datetime
 from PyRadar import PyRadar
 from PyRadar import Registration
 
-
 pyradar = PyRadar()
 pyradar.set_config("config.toml")
 pyradar.set_logger(pyradar.config.get("directories", "log") + "/anto_parse.log")

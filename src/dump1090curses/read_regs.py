@@ -10,7 +10,6 @@ import shelve
 import os
 import sys
 
-
 CALLSIGNS = "callsigns"
 if __name__ == "__main__":
     dbname = os.getenv("REGDBNAME", "planes.db")
